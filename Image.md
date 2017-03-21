@@ -32,7 +32,7 @@ A function to save the image to a png file with pixel values from 0 to 255 (gray
 * cmap: the colourmap to be applied, should be a matplotlib colormap object. Default is None, in which case the image will be saved in grayscale. 
 
 ## Example Usage
-Import Image class, set scalebar to 10nm per pixel, initialize Image class.
-*import Image
-scale = 10*1e-9
+Import Image class, set scalebar to 10nm per pixel, initialize Image class.  
+*import Image  
+scale = 10*1e-9  
 Im = Image.Image(data, calibration=scale)*
