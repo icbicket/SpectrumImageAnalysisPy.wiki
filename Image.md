@@ -33,6 +33,6 @@ A function to save the image to a png file with pixel values from 0 to 255 (gray
 
 ## Example Usage
 Import Image class, set scalebar to 10nm per pixel, initialize Image class.  
-*import Image  
-scale = 10*1e-9  
-Im = Image.Image(data, calibration=scale)*
+*import Image*  
+*scale = 1e-8**  
+*Im = Image.Image(data, calibration=scale)*
