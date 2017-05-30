@@ -1,7 +1,7 @@
 An image is a 2D dataset (two spatial dimensions), assumed to by a grayscale image. Colourmaps may be applied when plotting.
 
 ## Syntax
-*Image(Img, calibration=0)*
+    Image(Img, calibration=0)
 
 ### Input
 **Required:**
@@ -33,6 +33,6 @@ A function to save the image to a png file with pixel values from 0 to 255 (gray
 
 ## Example Usage
 Import Image class, set scalebar to 10nm per pixel, initialize Image class.
-*import Image*  
-*scale = 1e-8 *  
-*Im = Image.Image(data, calibration=scale)*
+    import Image  
+    scale = 1e-8  
+    Im = Image.Image(data, calibration=scale)  
